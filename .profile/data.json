@@ -1,37 +1,37 @@
 {
- "key": "9686ef5",
- "stars": 8,
- "contributions": 850,
- "repos": 8,
+ "key": "addd4273",
+ "stars": 2,
+ "contributions": 866,
+ "repos": 6,
  "followers": 2,
  "languages": [
-  [
-   "Java",
-   94810108
-  ],
-  [
-   "C++",
-   43705185
-  ],
   [
    "Kotlin",
    25304164
   ],
   [
-   "C",
-   21593193
-  ],
-  [
-   "Assembly",
-   5903832
+   "Java",
+   8377943
   ],
   [
    "HTML",
-   3425215
+   821362
   ],
   [
-   "Swift",
-   3397192
+   "Python",
+   22828
+  ],
+  [
+   "JavaScript",
+   11085
+  ],
+  [
+   "C#",
+   8841
+  ],
+  [
+   "AIDL",
+   2719
   ]
  ],
  "days": [
@@ -67,7 +67,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 1,
     "day": 21,
     "today": false
    }
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 7,
+    "c": 23,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,18 +128,18 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 21
  },
  "pins": [],
  "all": [
   {
-   "name": "MoltenGram",
-   "url": "https://github.com/MoltenSt4r/MoltenGram",
+   "name": "limba",
+   "url": "https://github.com/MoltenSt4r/limba",
    "text": "",
    "fork": false,
-   "stars": 7,
-   "language": "Java",
+   "stars": 1,
+   "language": "HTML",
    "topics": []
   },
   {
@@ -148,30 +152,12 @@
    "topics": []
   },
   {
-   "name": "limba",
-   "url": "https://github.com/MoltenSt4r/limba",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "MoltenMolly",
    "url": "https://github.com/MoltenSt4r/MoltenMolly",
    "text": "Molly fork with Monet chat bubble fixes and strictly sandboxed plugins with per-plugin permissions",
    "fork": false,
    "stars": 0,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "MoltenGram-Desktop",
-   "url": "https://github.com/MoltenSt4r/MoltenGram-Desktop",
-   "text": "MoltenGram-Desktop – Кросс-платформенный Telegram-клиент на базе exDesktop с Material Expressive дизайном, расширенной кастомизацией, лентой каналов, функциями AyuGram, плагинами и фишками MoltenGram",
-   "fork": true,
-   "stars": 0,
-   "language": "C++",
    "topics": []
   },
   {
