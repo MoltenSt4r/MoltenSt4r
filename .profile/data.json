@@ -1,9 +1,9 @@
 {
- "key": "fe83e015",
+ "key": "dedde99a",
  "stars": 2,
  "contributions": 1131,
  "repos": 6,
- "followers": 3,
+ "followers": 4,
  "languages": [
   [
    "Kotlin",
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
